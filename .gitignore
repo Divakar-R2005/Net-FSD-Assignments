@@ -1,0 +1,56 @@
+# Build outputs
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+
+# Visual Studio & VS Code
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.sln.iml
+
+# JetBrains Rider (if used)
+.idea/
+
+# NuGet & .NET caches
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results & coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.cache
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Submission archives (prevent accidentally committing ZIPs)
+*.zip
